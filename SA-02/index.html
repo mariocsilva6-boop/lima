@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio web de Mario Cesar: sobre mim, habilidades, projetos e contato.">
+  <title>Mario | Portfólio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header id="topo">
+    <a href="#inicio" class="logo">Mario</a>
+    <nav aria-label="Navegação principal">
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre mim</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="inicio" class="hero">
+      <div>
+        <p>Olá, eu sou</p>
+        <h1>Mario Cesar de Oliveira Silva</h1>
+        <p class="destaque">Desenvolvedor Web em formação</p>
+        <p>Crio páginas responsivas, acessíveis e rápidas usando HTML semântico e CSS moderno.</p>
+        <a href="#projetos" class="botao">Ver projetos</a>
+      </div>
+      <img src="mario.jpg" alt="Foto de perfil do Mario" width="200" height="200">
+    </section>
+
+    <section id="sobre">
+      <h2>Sobre mim</h2>
+
+      <article>
+        <h3>Quem sou</h3>
+        <p>Estudante do curso técnico em Desenvolvimento de Sistemas, apaixonado por tecnologia e por resolver problemas com código. Gosto de aprender de forma autônoma e trabalhar em equipe.</p>
+        
+        <h3>Formação</h3>
+        <ul>
+          <li>Técnico em Desenvolvimento de Sistemas (cursando)</li>
+          <li>Curso de lógica de programação</li>
+          <li>Curso de HTML e CSS</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>Habilidades</h3>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Tecnologia</th>
+              <th scope="col">Nível</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>HTML5 semântico</td>
+              <td>Intermediário</td>
+            </tr>
+            <tr>
+              <td>CSS3 (box model, posicionamento, efeitos)</td>
+              <td>Intermediário</td>
+            </tr>
+            <tr>
+              <td>Otimização de imagens</td>
+              <td>Básico</td>
+            </tr>
+            <tr>
+              <td>Git e GitHub</td>
+              <td>Básico</td>
+            </tr>
+          </tbody>
+        </table>
+      </article>
+    </section>
+
+    <section id="projetos">
+      <h2>Projetos</h2>
+
+      <article id="projeto-1">
+        <img src="image1.png" alt="Ilustração de um site institucional" width="400" height="240" loading="lazy">
+        <span>HTML + CSS</span>
+        <h3>Site institucional</h3>
+        <p>Página responsiva com menu, seções e formulário, validada pelo W3C.</p>
+        <a href="#">Ver detalhes</a>
+      </article>
+
+      <article id="projeto-2">
+        <img src="image2.png" alt="Ilustração de um aplicativo mobile" width="400" height="240" loading="lazy">
+        <span>Mobile first</span>
+        <h3>Layout de app mobile</h3>
+        <p>Protótipo de interface criado com Flexbox, Grid e animações leves.</p>
+        <a href="#">Ver detalhes</a>
+      </article>
+
+      <article id="projeto-3">
+        <img src="image3.png" alt="Ilustração de um gráfico de barras" width="400" height="240" loading="lazy">
+        <span>Dashboard</span>
+        <h3>Painel de dados</h3>
+        <p>Tela de indicadores com tabelas, cards e efeitos de transição.</p>
+        <a href="#">Ver detalhes</a>
+      </article>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+
+      <form action="#" method="post">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required>
+
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem" required></textarea>
+
+        <button type="submit" class="botao">Enviar mensagem</button>
+      </form>
+
+      <aside>
+        <h3>Vamos conversar?</h3>
+        <ul>
+          <li>E-mail: <a href="mailto:seuemail@exemplo.com">seuemail@exemplo.com</a></li>
+          <li>GitHub: <a href="https://github.com/seu-usuario" target="_blank" rel="noopener">github.com/seu-usuario</a></li>
+          <li>LinkedIn: <a href="https://linkedin.com/in/seu-usuario" target="_blank" rel="noopener">linkedin.com/in/seu-usuario</a></li>
+        </ul>
+      </aside>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Mario Cesar. Todos os direitos reservados.</p>
+    <a href="#topo" aria-label="Voltar ao topo">↑</a>
+  </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,255 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #eef3fa;
+  color: #333;
+  line-height: 2;
+}
+img {
+  border-radius: 20px;
+  object-fit: cover;
+  object-position: center;
+}
+a {
+  color: #2563eb;
+  text-decoration: none;
+}
+a:hover {
+  color: #60a5fa;
+}
+#topo {
+  background: linear-gradient(90deg, #0f172a, #1e40af);
+  padding: 25px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 15px #00000030;
+}
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: white;
+}
+#topo ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+#topo a {
+  color: white;
+  font-weight: bold;
+}
+#topo a:hover {
+  color: #93c5fd;
+}
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+section {
+  padding: 50px 0;
+  border-bottom: 1px solid #dbeafe;
+}
+h2 {
+  font-size: 30px;
+  color: #1e3a8a;
+  margin-bottom: 25px;
+  border-left: 5px solid #2563eb;
+  padding-left: 15px;
+}
+h3 {
+  color: #2563eb;
+  margin-bottom: 12px;
+}
+.botao {
+  display: inline-block;
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  color: white;
+  padding: 13px 28px;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  margin-top: 15px;
+  font-weight: bold;
+  box-shadow: 0 4px 10px #2563eb50;
+}
+
+.botao:hover {
+  background: #1e40af;
+  color: white;
+  box-shadow: 0 6px 15px #2563eb70;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  margin-top: 25px;
+  box-shadow: 0 5px 20px #00000012;
+}
+
+.hero h1 {
+  font-size: 38px;
+  color: #1e3a8a;
+  margin: 15px 0;
+}
+
+.hero .destaque {
+  color: #2563eb;
+  font-weight: bold;
+  font-size: 19px;
+}
+
+.hero img {
+  width: 200px;
+  border-radius: 100%;
+  border: 6px solid #dbeafe;
+  box-shadow: 0 5px 20px #2563eb40;
+}
+#sobre article {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 15px #00000012;
+  border-bottom: 4px solid #2563eb;
+}
+#sobre article:hover {
+  transform: translateY(-5px);
+}
+#sobre ul {
+  margin-left: 25px;
+  margin-top: 10px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  margin-top: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px #00000012;
+}
+
+th, td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background: #1e40af;
+  color: white;
+}
+
+tr:hover {
+  background: #eff6ff;
+}
+
+#projetos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+#projetos h2 {
+  grid-column: 1 / -1;
+}
+#projetos h3 {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px #00000012;
+  border-top: 4px solid #2563eb;
+}
+#projetos h3:hover {
+  box-shadow: 0 10px 20px #2563eb25;
+}
+#projetos span {
+  display: inline-block;
+  background: #dbeafe;
+  color: #1e40af;
+  padding: 6px 12px;
+  border-radius: 20px;
+  margin: 12px 0;
+  font-size: 13px;
+}
+#projetos p {
+  margin-bottom: 15px;
+}
+form {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px #00000012;
+  margin-bottom: 25px;
+  border-top: 4px solid #2563eb;
+}
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #1e3a8a;
+}
+input, textarea {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 18px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+  transition: 0.3s;
+}
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 8px #2563eb40;
+}
+footer {
+  text-align: center;
+  padding: 35px;
+  background: linear-gradient(90deg, #0f172a, #1e40af);
+  color: white;
+  margin-top: 30px;
+}
+footer a {
+  color: #93c5fd;
+  font-weight: bold;
+}
+footer a:hover {
+  color: white;
+}
+@media (max-width: 600px) {
+  #topo, .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  #topo ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+  }
+  .hero {
+    flex-direction: column-reverse;
+    padding: 25px;
+    }
+  .hero h1 {
+    font-size: 28px;
+  }
+  .hero img {
+    width: 180px;
+  }
+  h2 {
+    font-size: 24px;
+  }
+}
